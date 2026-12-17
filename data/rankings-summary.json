@@ -1,0 +1,233 @@
+{
+  "updatedAt": "2026-12-17T08:06:41.192Z",
+  "sourceUrl": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/rankings/",
+  "primaryIssuerCount": 534,
+  "countsBySource": {
+    "US_SEC": 245,
+    "JP_EDINET": 179,
+    "TW_TWSE": 120,
+    "KR_DART": 50
+  },
+  "topLatestFilings": [
+    {
+      "symbol": "2317.TW",
+      "name": "Hon Hai Precision Industry Co., Ltd. (Foxconn)",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$7.66T",
+      "yoyPct": null,
+      "operatingMarginPct": 3.7,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2317-tw/"
+    },
+    {
+      "symbol": "2382.TW",
+      "name": "Quanta Computer Inc.",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$2.96T",
+      "yoyPct": null,
+      "operatingMarginPct": 3,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2382-tw/"
+    },
+    {
+      "symbol": "3231.TW",
+      "name": "Wistron Corporation",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$2.89T",
+      "yoyPct": null,
+      "operatingMarginPct": 3.8,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/3231-tw/"
+    },
+    {
+      "symbol": "6669.TW",
+      "name": "Wiwynn Corporation",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$989.28B",
+      "yoyPct": null,
+      "operatingMarginPct": 7.1,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/6669-tw/"
+    },
+    {
+      "symbol": "2357.TW",
+      "name": "ASUSTeK Computer Inc. (ASUS)",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$742.43B",
+      "yoyPct": null,
+      "operatingMarginPct": 7.6,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2357-tw/"
+    },
+    {
+      "symbol": "2356.TW",
+      "name": "Inventec Corporation",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$742.26B",
+      "yoyPct": null,
+      "operatingMarginPct": 1.7,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2356-tw/"
+    },
+    {
+      "symbol": "2308.TW",
+      "name": "Delta Electronics, Inc.",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$539.67B",
+      "yoyPct": null,
+      "operatingMarginPct": 17,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2308-tw/"
+    },
+    {
+      "symbol": "2454.TW",
+      "name": "MediaTek Inc.",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$469.39B",
+      "yoyPct": null,
+      "operatingMarginPct": 15.5,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2454-tw/"
+    },
+    {
+      "symbol": "2376.TW",
+      "name": "GIGA-BYTE Technology Co., Ltd. (Gigabyte)",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$403.98B",
+      "yoyPct": null,
+      "operatingMarginPct": 7,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2376-tw/"
+    },
+    {
+      "symbol": "2345.TW",
+      "name": "Accton Technology Corporation",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$286.40B",
+      "yoyPct": null,
+      "operatingMarginPct": 14.1,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2345-tw/"
+    },
+    {
+      "symbol": "2408.TW",
+      "name": "Nanya Technology Corporation",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$265.28B",
+      "yoyPct": null,
+      "operatingMarginPct": 74.6,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2408-tw/"
+    },
+    {
+      "symbol": "2344.TW",
+      "name": "Winbond Electronics Corporation",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$180.43B",
+      "yoyPct": null,
+      "operatingMarginPct": 47.3,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2344-tw/"
+    },
+    {
+      "symbol": "3017.TW",
+      "name": "Asia Vital Components Co., Ltd. (AVC)",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$157.25B",
+      "yoyPct": null,
+      "operatingMarginPct": 26.9,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/3017-tw/"
+    },
+    {
+      "symbol": "4958.TW",
+      "name": "Zhen Ding Technology Holding Limited",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$153.78B",
+      "yoyPct": null,
+      "operatingMarginPct": 9.7,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/4958-tw/"
+    },
+    {
+      "symbol": "2301.TW",
+      "name": "Lite-On Technology Corporation",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$153.51B",
+      "yoyPct": null,
+      "operatingMarginPct": 13.7,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2301-tw/"
+    },
+    {
+      "symbol": "2383.TW",
+      "name": "Elite Material Co., Ltd. (EMC)",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$141.23B",
+      "yoyPct": null,
+      "operatingMarginPct": 27.3,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2383-tw/"
+    },
+    {
+      "symbol": "3037.TW",
+      "name": "Unimicron Technology Corp.",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$132.99B",
+      "yoyPct": null,
+      "operatingMarginPct": 15,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/3037-tw/"
+    },
+    {
+      "symbol": "2327.TW",
+      "name": "Yageo Corporation",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$132.15B",
+      "yoyPct": null,
+      "operatingMarginPct": 27.2,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2327-tw/"
+    },
+    {
+      "symbol": "2379.TW",
+      "name": "Realtek Semiconductor Corp.",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$111.71B",
+      "yoyPct": null,
+      "operatingMarginPct": 10.9,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/2379-tw/"
+    },
+    {
+      "symbol": "3034.TW",
+      "name": "Novatek Microelectronics Corp.",
+      "region": "TW",
+      "source": "TWSE/TPEx",
+      "period": "2026-Q3 YTD",
+      "revenue": "NT$82.78B",
+      "yoyPct": null,
+      "operatingMarginPct": 21.2,
+      "url": "https://silicondesk.gdgd-semiconductor-en.workers.dev/tracker/companies/3034-tw/"
+    }
+  ]
+}
