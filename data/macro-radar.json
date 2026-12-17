@@ -1,0 +1,398 @@
+{
+  "updatedAt": "2026-12-17T08:06:41.181Z",
+  "totalTrackedCompanies": 700,
+  "totalPrimaryFinancialCompanies": 534,
+  "sourceBreakdown": {
+    "usSec": 245,
+    "jpEdinet": 179,
+    "twTwseTpex": 60,
+    "krDart": 50,
+    "otherPrimary": 0
+  },
+  "cycleRegime": {
+    "regime": "Expansion",
+    "score": 79,
+    "headline": "Broad AI-Led Semiconductor Expansion",
+    "rationale": "Median revenue YoY (+11.1%) and positive breadth (85.7%) confirm healthy expansion while inventory-vs-sales spread (-1pp) remains controlled.",
+    "medianRevenueYoyPct": 11.1,
+    "positiveYoyBreadthPct": 85.7,
+    "medianCapexIntensityPct": 4.9,
+    "medianRdIntensityPct": 5,
+    "medianInventoryYoyPct": 10.1,
+    "medianOperatingMarginPct": 17.7,
+    "inventoryVsSalesSpreadPct": -1
+  },
+  "segments": [
+    {
+      "id": "front-end-equipment",
+      "name": "Front-End Equipment (WFE)",
+      "shortName": "WFE Tools",
+      "stageParam": 3,
+      "totalCompanyCount": 82,
+      "primaryFinancialCount": 57,
+      "yoySampleCount": 57,
+      "medianRevenueYoyPct": 8.2,
+      "positiveYoyPct": 80.7,
+      "medianOperatingMarginPct": 16.3,
+      "opMarginSampleCount": 13,
+      "medianRdIntensityPct": 8,
+      "rdSampleCount": 46,
+      "medianCapexIntensityPct": 4.6,
+      "capexSampleCount": 54,
+      "medianInventoryYoyPct": 4.9,
+      "inventorySampleCount": 53,
+      "topLeaders": [
+        {
+          "id": "onto",
+          "symbol": "ONTO",
+          "name": "Onto Innovation Inc.",
+          "yoyPct": 87.8,
+          "capexIntensityPct": 0.4,
+          "rdIntensityPct": 11
+        },
+        {
+          "id": "lrcx",
+          "symbol": "LRCX",
+          "name": "Lam Research Corporation",
+          "yoyPct": 54.4,
+          "capexIntensityPct": 3.1,
+          "rdIntensityPct": 8.1
+        },
+        {
+          "id": "amat",
+          "symbol": "AMAT",
+          "name": "Applied Materials, Inc.",
+          "yoyPct": 53.1,
+          "capexIntensityPct": 6.6,
+          "rdIntensityPct": 10.8
+        },
+        {
+          "id": "aeis",
+          "symbol": "AEIS",
+          "name": "Advanced Energy Industries, Inc.",
+          "yoyPct": 50.3,
+          "capexIntensityPct": 4.5,
+          "rdIntensityPct": 9.6
+        }
+      ]
+    },
+    {
+      "id": "materials-chemicals",
+      "name": "Materials, Wafers & Chemicals",
+      "shortName": "Materials",
+      "stageParam": 2,
+      "totalCompanyCount": 182,
+      "primaryFinancialCount": 143,
+      "yoySampleCount": 143,
+      "medianRevenueYoyPct": 6.4,
+      "positiveYoyPct": 82.5,
+      "medianOperatingMarginPct": 15.2,
+      "opMarginSampleCount": 31,
+      "medianRdIntensityPct": 2.8,
+      "rdSampleCount": 105,
+      "medianCapexIntensityPct": 6.5,
+      "capexSampleCount": 127,
+      "medianInventoryYoyPct": 6.1,
+      "inventorySampleCount": 127,
+      "topLeaders": [
+        {
+          "id": "axti",
+          "symbol": "AXTI",
+          "name": "AXT, Inc.",
+          "yoyPct": 162.1,
+          "capexIntensityPct": 19.1,
+          "rdIntensityPct": 5.3
+        },
+        {
+          "id": "3081-two",
+          "symbol": "3081.TWO",
+          "name": "LandMark Optoelectronics Corporation",
+          "yoyPct": 148.2,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "2383-tw",
+          "symbol": "2383.TW",
+          "name": "Elite Material Co., Ltd. (EMC)",
+          "yoyPct": 124.7,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "6274-tw",
+          "symbol": "6274.TW",
+          "name": "Taiwan Union Technology Corporation (TUC)",
+          "yoyPct": 103.7,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        }
+      ]
+    },
+    {
+      "id": "foundry-logic",
+      "name": "Foundry & Logic Fabs",
+      "shortName": "Foundry",
+      "stageParam": 4,
+      "totalCompanyCount": 13,
+      "primaryFinancialCount": 9,
+      "yoySampleCount": 9,
+      "medianRevenueYoyPct": 20.2,
+      "positiveYoyPct": 66.7,
+      "medianOperatingMarginPct": 21.1,
+      "opMarginSampleCount": 4,
+      "medianRdIntensityPct": 7.1,
+      "rdSampleCount": 5,
+      "medianCapexIntensityPct": 22.9,
+      "capexSampleCount": 6,
+      "medianInventoryYoyPct": 2.1,
+      "inventorySampleCount": 6,
+      "topLeaders": [
+        {
+          "id": "6770-tw",
+          "symbol": "6770.TW",
+          "name": "Powerchip Semiconductor Manufacturing Corp. (PSMC)",
+          "yoyPct": 61.4,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "3105-two",
+          "symbol": "3105.TWO",
+          "name": "WIN Semiconductors Corp.",
+          "yoyPct": 32.2,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "tsm",
+          "symbol": "TSM",
+          "name": "Taiwan Semiconductor Manufacturing Company Limited",
+          "yoyPct": 25,
+          "capexIntensityPct": 33,
+          "rdIntensityPct": 7.1
+        },
+        {
+          "id": "000990-ks",
+          "symbol": "000990.KS",
+          "name": "DB HiTek Co., Ltd.",
+          "yoyPct": 23.5,
+          "capexIntensityPct": 10.5,
+          "rdIntensityPct": null
+        }
+      ]
+    },
+    {
+      "id": "memory-storage",
+      "name": "Memory (HBM/DRAM/NAND) & Storage",
+      "shortName": "Memory",
+      "stageParam": 4,
+      "totalCompanyCount": 18,
+      "primaryFinancialCount": 17,
+      "yoySampleCount": 14,
+      "medianRevenueYoyPct": 53.5,
+      "positiveYoyPct": 100,
+      "medianOperatingMarginPct": 47.3,
+      "opMarginSampleCount": 7,
+      "medianRdIntensityPct": 6.3,
+      "rdSampleCount": 10,
+      "medianCapexIntensityPct": 5.2,
+      "capexSampleCount": 13,
+      "medianInventoryYoyPct": 26,
+      "inventorySampleCount": 10,
+      "topLeaders": [
+        {
+          "id": "8299-tw",
+          "symbol": "8299.TW",
+          "name": "Phison Electronics Corp.",
+          "yoyPct": 301.4,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "2344-tw",
+          "symbol": "2344.TW",
+          "name": "Winbond Electronics Corporation",
+          "yoyPct": 201.8,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "2337-tw",
+          "symbol": "2337.TW",
+          "name": "Macronix International Co., Ltd.",
+          "yoyPct": 167.6,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "440110-kq",
+          "symbol": "440110.KQ",
+          "name": "FADU Inc.",
+          "yoyPct": 112.4,
+          "capexIntensityPct": 4.4,
+          "rdIntensityPct": null
+        }
+      ]
+    },
+    {
+      "id": "substrates-osat",
+      "name": "Substrates, OSAT & Test",
+      "shortName": "OSAT / Pkg",
+      "stageParam": 5,
+      "totalCompanyCount": 73,
+      "primaryFinancialCount": 62,
+      "yoySampleCount": 62,
+      "medianRevenueYoyPct": 12.8,
+      "positiveYoyPct": 88.7,
+      "medianOperatingMarginPct": 25.7,
+      "opMarginSampleCount": 23,
+      "medianRdIntensityPct": 6.2,
+      "rdSampleCount": 35,
+      "medianCapexIntensityPct": 4.2,
+      "capexSampleCount": 51,
+      "medianInventoryYoyPct": 16.3,
+      "inventorySampleCount": 52,
+      "topLeaders": [
+        {
+          "id": "aehr",
+          "symbol": "AEHR",
+          "name": "Aehr Test Systems",
+          "yoyPct": 200,
+          "capexIntensityPct": 0,
+          "rdIntensityPct": 12.4
+        },
+        {
+          "id": "klic",
+          "symbol": "KLIC",
+          "name": "Kulicke and Soffa Industries, Inc.",
+          "yoyPct": 131,
+          "capexIntensityPct": 2.6,
+          "rdIntensityPct": 12.1
+        },
+        {
+          "id": "2360-tw",
+          "symbol": "2360.TW",
+          "name": "Chroma ATE Inc.",
+          "yoyPct": 122.6,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "wat",
+          "symbol": "WAT",
+          "name": "Waters Corporation",
+          "yoyPct": 120.9,
+          "capexIntensityPct": 3.6,
+          "rdIntensityPct": 6
+        }
+      ]
+    },
+    {
+      "id": "ai-compute-networking",
+      "name": "AI Compute, ASICs & Networking",
+      "shortName": "AI Compute",
+      "stageParam": 6,
+      "totalCompanyCount": 124,
+      "primaryFinancialCount": 87,
+      "yoySampleCount": 85,
+      "medianRevenueYoyPct": 9.3,
+      "positiveYoyPct": 80,
+      "medianOperatingMarginPct": 14.6,
+      "opMarginSampleCount": 10,
+      "medianRdIntensityPct": 12.2,
+      "rdSampleCount": 67,
+      "medianCapexIntensityPct": 4.7,
+      "capexSampleCount": 75,
+      "medianInventoryYoyPct": 8.4,
+      "inventorySampleCount": 71,
+      "topLeaders": [
+        {
+          "id": "ionq",
+          "symbol": "IONQ",
+          "name": "IonQ, Inc.",
+          "yoyPct": 335.6,
+          "capexIntensityPct": 9.4,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "sitm",
+          "symbol": "SITM",
+          "name": "SiTime Corporation",
+          "yoyPct": 257.3,
+          "capexIntensityPct": 3.4,
+          "rdIntensityPct": 20.9
+        },
+        {
+          "id": "lscc",
+          "symbol": "LSCC",
+          "name": "Lattice Semiconductor Corporation",
+          "yoyPct": 118.3,
+          "capexIntensityPct": 6,
+          "rdIntensityPct": 27.6
+        },
+        {
+          "id": "3443-tw",
+          "symbol": "3443.TW",
+          "name": "Global Unichip Corp. (GUC)",
+          "yoyPct": 108,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        }
+      ]
+    },
+    {
+      "id": "odm-power-cooling",
+      "name": "Server ODM, Power & Cooling",
+      "shortName": "ODM & Power",
+      "stageParam": 8,
+      "totalCompanyCount": 208,
+      "primaryFinancialCount": 159,
+      "yoySampleCount": 154,
+      "medianRevenueYoyPct": 18.8,
+      "positiveYoyPct": 92.2,
+      "medianOperatingMarginPct": 13.7,
+      "opMarginSampleCount": 22,
+      "medianRdIntensityPct": 5.2,
+      "rdSampleCount": 85,
+      "medianCapexIntensityPct": 3.3,
+      "capexSampleCount": 123,
+      "medianInventoryYoyPct": 17.5,
+      "inventorySampleCount": 105,
+      "topLeaders": [
+        {
+          "id": "smci",
+          "symbol": "SMCI",
+          "name": "Super Micro Computer, Inc.",
+          "yoyPct": 297.5,
+          "capexIntensityPct": 0.2,
+          "rdIntensityPct": 1.1
+        },
+        {
+          "id": "apld",
+          "symbol": "APLD",
+          "name": "Applied Digital Corporation",
+          "yoyPct": 224.8,
+          "capexIntensityPct": null,
+          "rdIntensityPct": null
+        },
+        {
+          "id": "crwv",
+          "symbol": "CRWV",
+          "name": "CoreWeave, Inc.",
+          "yoyPct": 168.2,
+          "capexIntensityPct": null,
+          "rdIntensityPct": 4.2
+        },
+        {
+          "id": "alab",
+          "symbol": "ALAB",
+          "name": "Astera Labs, Inc.",
+          "yoyPct": 153.6,
+          "capexIntensityPct": 7.7,
+          "rdIntensityPct": 29.2
+        }
+      ]
+    }
+  ]
+}
